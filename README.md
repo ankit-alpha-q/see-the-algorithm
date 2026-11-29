@@ -27,6 +27,7 @@ From the MahaDev YouTube channel's *See the Algorithm* Shorts.
 |  | Predators and prey, and the cycle that never ends | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-foxes/) | [foxes.js](./g-foxes/foxes.js) |
 |  | Pick a random corner, move halfway, repeat | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-chaos/) | [chaos.js](./g-chaos/chaos.js) |
 |  | A genetic algorithm teaches 300 dots to find the exit | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-maze/) | [maze.js](./g-maze/maze.js) |
+|  | One greedy blob joins 20 kind ones. Who takes over? | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-greedy/) | [greedy.js](./g-greedy/greedy.js) |
 
 Every algorithm is a generator that `yield`s once per comparison, so each lane gets
 the same number of comparisons per frame: a fair race.
