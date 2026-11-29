@@ -21,6 +21,7 @@ From the MahaDev YouTube channel's *See the Algorithm* Shorts.
 | 14 | An infinite fractal from z = z² + c | [live](https://ankit-alpha-q.github.io/see-the-algorithm/mandelbrot/) | [mandelbrot.js](./mandelbrot/mandelbrot.js) |
 | 15 | A snake game with a breadth-first-search brain | [live](https://ankit-alpha-q.github.io/see-the-algorithm/snake-ai/) | [snake-ai.js](./snake-ai/snake-ai.js) |
 |  | A genetic algorithm teaches 120 rockets to fly | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-rockets/) | [rockets.js](./g-rockets/rockets.js) |
+|  | One sick dot among 220. How far does it spread? | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-virus/) | [virus.js](./g-virus/virus.js) |
 
 Every algorithm is a generator that `yield`s once per comparison, so each lane gets
 the same number of comparisons per frame: a fair race.
