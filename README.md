@@ -26,6 +26,7 @@ From the MahaDev YouTube channel's *See the Algorithm* Shorts.
 |  | 120 tiny neural networks learn to jump over walls | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-jump/) | [jump.js](./g-jump/jump.js) |
 |  | Predators and prey, and the cycle that never ends | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-foxes/) | [foxes.js](./g-foxes/foxes.js) |
 |  | Pick a random corner, move halfway, repeat | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-chaos/) | [chaos.js](./g-chaos/chaos.js) |
+|  | A genetic algorithm teaches 300 dots to find the exit | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-maze/) | [maze.js](./g-maze/maze.js) |
 
 Every algorithm is a generator that `yield`s once per comparison, so each lane gets
 the same number of comparisons per frame: a fair race.
