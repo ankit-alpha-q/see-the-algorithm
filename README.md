@@ -23,6 +23,7 @@ From the MahaDev YouTube channel's *See the Algorithm* Shorts.
 |  | A genetic algorithm teaches 120 rockets to fly | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-rockets/) | [rockets.js](./g-rockets/rockets.js) |
 |  | One sick dot among 220. How far does it spread? | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-virus/) | [virus.js](./g-virus/virus.js) |
 |  | Throw random dots at a square; count the ones inside the circle | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-pi/) | [pi.js](./g-pi/pi.js) |
+|  | 120 tiny neural networks learn to jump over walls | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-jump/) | [jump.js](./g-jump/jump.js) |
 
 Every algorithm is a generator that `yield`s once per comparison, so each lane gets
 the same number of comparisons per frame: a fair race.
