@@ -31,6 +31,7 @@ From the MahaDev YouTube channel's *See the Algorithm* Shorts.
 |  | Seeds placed by turning the same angle each time | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-fib/) | [fib.js](./g-fib/fib.js) |
 |  | Every ball: 16 random left-or-right bounces | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-galton2/) | [galton2.js](./g-galton2/galton2.js) |
 |  | Drop needles on lined paper and count the crossings | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-needles/) | [needles.js](./g-needles/needles.js) |
+|  | Every step is random: up, down, left or right | [live](https://ankit-alpha-q.github.io/see-the-algorithm/g-walk/) | [walk.js](./g-walk/walk.js) |
 
 Every algorithm is a generator that `yield`s once per comparison, so each lane gets
 the same number of comparisons per frame: a fair race.
